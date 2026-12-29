@@ -100,3 +100,4 @@ databases: ["admin","config","local","studentDB"]
 - `{"ok": 1}` confirms the `students` collection was created successfully.
 - `show collections` / `db.getCollectionNames()` confirms `["students"]`.
 - `show dbs` / `listDatabases` confirms `"studentDB"` is active and persisted.
+
