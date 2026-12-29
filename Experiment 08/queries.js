@@ -66,3 +66,5 @@ printjson(deleteResult);
 print("\n=== Verify remaining students after delete ===");
 printjson(db.students.find().toArray());
 print("Total remaining documents: " + db.students.countDocuments());
+
+
