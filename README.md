@@ -109,3 +109,5 @@ curl -X DELETE http://localhost:3000/students/<STUDENT_ID>
 
 - `.gitignore` excludes `node_modules/` and `.env` so dependencies and database credentials are never committed.
 - `Experiment 09/.env.example` documents the required environment variables without real secrets.
+
+
